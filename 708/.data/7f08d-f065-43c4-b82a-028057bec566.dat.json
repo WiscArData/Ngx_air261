@@ -1,0 +1,81 @@
+{
+    "baselines": [
+        {
+            "blob": "QkhSObeiyNZCcPVst6W+xUKMvrK3owtZ",
+            "detector": "H3"
+        },
+        {
+            "blob": "QkhSObhLyr5CcPVsuEyiF0KMvrK4TB4R",
+            "detector": "H1"
+        },
+        {
+            "blob": "QkhSObi84nlCcPVsuL3Nz0KMvrK4uzcr",
+            "detector": "L1"
+        },
+        {
+            "blob": "QkhSObeAnw5CcPVst5Dg4UKMvrK3hCXt",
+            "detector": "L3"
+        },
+        {
+            "blob": "QkhSObwCurJCcPVsvAK3vkKMvrK8Aro8",
+            "detector": "L5"
+        }
+    ],
+    "commit": "6575a8d3a6772ca25a083ba3dc096d09dd4f8635",
+    "encoding": "base64",
+    "format": ">ff",
+    "signals": [
+        {
+            "blob": "Qbnp5juUfctCCQdPO5RoHA==",
+            "detector": "H3",
+            "isotope": "Ar40"
+        },
+        {
+            "blob": "Qbnp5rhVf/5CCQdPuE74dA==",
+            "detector": "H1",
+            "isotope": "Ar39"
+        },
+        {
+            "blob": "Qbnp5rjC7zVCCQdPuL9weQ==",
+            "detector": "L1",
+            "isotope": "Ar38"
+        },
+        {
+            "blob": "Qbnp5reU6fFCCQdPt4ZtWw==",
+            "detector": "L3",
+            "isotope": "Ar37"
+        },
+        {
+            "blob": "Qbnp5rwCxlhCCQdPvAK+7Q==",
+            "detector": "L5",
+            "isotope": "Ar36"
+        }
+    ],
+    "sniffs": [
+        {
+            "blob": null,
+            "detector": "H3",
+            "isotope": "Ar40"
+        },
+        {
+            "blob": null,
+            "detector": "H1",
+            "isotope": "Ar39"
+        },
+        {
+            "blob": null,
+            "detector": "L1",
+            "isotope": "Ar38"
+        },
+        {
+            "blob": null,
+            "detector": "L3",
+            "isotope": "Ar37"
+        },
+        {
+            "blob": null,
+            "detector": "L5",
+            "isotope": "Ar36"
+        }
+    ]
+}
