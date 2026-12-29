@@ -1,0 +1,81 @@
+{
+    "baselines": [
+        {
+            "blob": "QlwF5Lib2khCglPouJ1ytUKWnTW4msWw",
+            "detector": "H4"
+        },
+        {
+            "blob": "QlwF5LmOUHFCglPouY4pNkKWnTW5jomU",
+            "detector": "H2"
+        },
+        {
+            "blob": "QlwF5LlJl4BCglPouUuzBEKWnTW5SHL5",
+            "detector": "Ax"
+        },
+        {
+            "blob": "QlwF5Le+rQFCglPot8X/7kKWnTW3vR/k",
+            "detector": "L2"
+        },
+        {
+            "blob": "QlwF5DDb5v9CglPoMVvm/0KWnTUw2+b/",
+            "detector": "L4"
+        }
+    ],
+    "commit": "6575a8d3a6772ca25a083ba3dc096d09dd4f8635",
+    "encoding": "base64",
+    "format": ">ff",
+    "signals": [
+        {
+            "blob": "Qbkg4D4WqSNCCOgqPhYceA==",
+            "detector": "H4",
+            "isotope": "Ar40"
+        },
+        {
+            "blob": "Qbkg4LmGysxCCOgquYAxWA==",
+            "detector": "H2",
+            "isotope": "Ar39"
+        },
+        {
+            "blob": "Qbkg4LjTn9dCCOgquM+NCw==",
+            "detector": "Ax",
+            "isotope": "Ar38"
+        },
+        {
+            "blob": "Qbkg4LeuI19CCOgqt5PuJQ==",
+            "detector": "L2",
+            "isotope": "Ar37"
+        },
+        {
+            "blob": "QVJlXDnGBYBBYmKZOcYUiEFyoTU5xs9dQYE82DnGED1BiTVXOcbVzkGROAw5xYbMQZk6wDnDnSxBoT11OcY0vkGpQCo5x1anQbFC4DnHeylBuSDgOcYymUHBxww5xQ6KQcniVDnHBQ1B0ch/OcWz5UHZzU45xXwPQeHolznHjFdB6cqrOcSUIkHxz305xGK9QfnSPznFeepCAOmDOcYWrkIE6+M5w23tQgjoKjnFeiE=",
+            "detector": "L4",
+            "isotope": "Ar36"
+        }
+    ],
+    "sniffs": [
+        {
+            "blob": null,
+            "detector": "H4",
+            "isotope": "Ar40"
+        },
+        {
+            "blob": null,
+            "detector": "H2",
+            "isotope": "Ar39"
+        },
+        {
+            "blob": null,
+            "detector": "Ax",
+            "isotope": "Ar38"
+        },
+        {
+            "blob": null,
+            "detector": "L2",
+            "isotope": "Ar37"
+        },
+        {
+            "blob": null,
+            "detector": "L4",
+            "isotope": "Ar36"
+        }
+    ]
+}
